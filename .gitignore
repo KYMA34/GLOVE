@@ -1,0 +1,5 @@
+\.utmp
+\.vscode
+Library/
+Logs/
+\.git
